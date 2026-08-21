@@ -1,0 +1,398 @@
+html {
+  font-size: 16px; /* Tăng từ 14px lên 16px */
+}
+
+/* CSS Variables for theme colors and fonts */
+:root {
+  /* Colors */
+  --primary-color: #9370DB; /* Light purple as primary color */
+  --primary-dark: #7A5DC7; /* Darker variant for hover states */
+  --primary-light: #B792FF; /* Lighter variant for backgrounds */
+  --primary-very-light: #F4F0FF; /* Very light variant for subtle backgrounds */
+  --spa-secondary: #F4F0FF; /* Light purple background */
+  --text-on-primary: #ffffff; /* Text color on primary backgrounds */
+  
+  /* Fonts - Cập nhật font chữ chính */
+  --heading-font: 'Cormorant Garamond', 'Playfair Display', serif;
+  --body-font: 'Nunito Sans', 'Montserrat', sans-serif;
+  --accent-font: 'Great Vibes', cursive;
+  
+  /* Typography Scale - Tăng kích thước */
+  --font-size-xs: 0.875rem;   /* Tăng từ 0.75rem lên 0.875rem (14px) */
+  --font-size-sm: 1rem;       /* Tăng từ 0.875rem lên 1rem (16px) */
+  --font-size-base: 1.125rem; /* Tăng từ 1rem lên 1.125rem (18px) */
+  --font-size-md: 1.25rem;    /* Tăng từ 1.125rem lên 1.25rem (20px) */
+  --font-size-lg: 1.375rem;   /* Tăng từ 1.25rem lên 1.375rem (22px) */
+  --font-size-xl: 1.625rem;   /* Tăng từ 1.5rem lên 1.625rem (26px) */
+  --font-size-2xl: 1.875rem;  /* Tăng từ 1.75rem lên 1.875rem (30px) */
+  --font-size-3xl: 2.25rem;   /* Tăng từ 2rem lên 2.25rem (36px) */
+  --font-size-4xl: 2.75rem;   /* Tăng từ 2.5rem lên 2.75rem (44px) */
+  
+  /* Font weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Line Heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+}
+
+/* Apply fonts to body and all text */
+body {
+  font-family: var(--body-font);
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  color: #333;
+  min-height: 100vh;
+  min-height: 100%;
+  position: relative;
+  display: block;
+}
+
+/* Apply heading font to all headings với tỷ lệ font size hài hòa */
+h1, .h1 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-4xl);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  margin-bottom: 1.5rem;
+}
+
+h2, .h2 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-3xl);
+  line-height: var(--line-height-tight);
+  margin-bottom: 1.25rem;
+}
+
+h3, .h3 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-2xl);
+  line-height: var(--line-height-tight);
+  margin-bottom: 1rem;
+}
+
+h4, .h4 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-xl);
+  margin-bottom: 0.75rem;
+}
+
+h5, .h5 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-lg);
+  margin-bottom: 0.75rem;
+}
+
+h6, .h6 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-md);
+  margin-bottom: 0.5rem;
+}
+
+/* Display headings - Cho các tiêu đề lớn, trang trọng */
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.1;
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+/* Special styling for hero titles - với font chữ đặc biệt */
+.hero-title {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-tight);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Section title - Tiêu đề cho các phần quan trọng */
+.section-title h2 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--letter-spacing-tight);
+  position: relative;
+  display: inline-block;
+}
+
+/* Các đoạn văn dễ đọc hơn */
+p {
+  margin-bottom: 1rem;
+  line-height: var(--line-height-relaxed);
+}
+
+/* Lead text - Cho các đoạn văn quan trọng */
+.lead {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-light);
+  line-height: 1.6;
+}
+
+/* Navbar brand với font nghệ thuật */
+.spa-logo {
+  font-family: var(--accent-font), var(--heading-font);
+  font-weight: var(--font-weight-normal);
+  font-size: var(--font-size-2xl);
+  letter-spacing: var(--letter-spacing-wider);
+}
+
+.spa-tagline {
+  font-family: var(--body-font);
+  font-weight: var(--font-weight-light);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: var(--font-size-sm);
+}
+
+/* Footer heading style */
+.footer-heading {
+  font-family: var(--heading-font);
+  margin-bottom: 1.2rem;
+  font-size: var(--font-size-xl);
+}
+
+/* Card titles */
+.card-title {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Button styling với font bắt mắt */
+.btn {
+  font-family: var(--body-font);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+  font-size: var(--font-size-sm);
+}
+
+/* Style cho link */
+a {
+  transition: color 0.2s ease-in-out;
+}
+
+/* Small text và footer text */
+.small, small, .footer-text {
+  font-size: var(--font-size-sm);
+}
+
+/* Font cho giá và số liệu */
+.price, .number {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-bold);
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 18px; /* Tăng từ 16px lên 18px */
+  }
+}
+
+/* Remove conflicting styles */
+body {
+  min-height: 100vh;
+  min-height: 100%;
+  position: relative;
+  display: block; /* Override any flex display */
+}
+
+/* Button overrides */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--text-on-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: var(--text-on-primary);
+}
+
+/* Text colors */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+/* Card, navbar and other component styles */
+.card-header.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.nav-pills .nav-link.active, 
+.nav-pills .show > .nav-link {
+  background-color: var(--primary-color);
+  border-color: var(--primary-dark);
+}
+
+/* Service Cards Styling */
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(147, 112, 219, 0.2) !important;
+    border-color: var(--primary-light);
+}
+
+.service-image {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.service-card .btn {
+    border-radius: 4px;
+}
+
+/* Loading spinner styling */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Service Details Styling */
+.service-details-image {
+    border-radius: 8px;
+    max-height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Section spacing */
+section.section {
+    margin: 5rem 0; /* Add significant vertical spacing between sections */
+    padding: 3rem 0; /* Add internal padding within sections */
+}
+
+/* First section should have less top margin */
+section.section:first-of-type,
+section.hero-section {
+    margin-top: 0;
+}
+
+/* Hero section specific styling */
+.hero-section {
+    padding: 4rem 0;
+    margin-bottom: 5rem;
+}
+
+/* Responsive section spacing */
+@media (max-width: 768px) {
+    section.section {
+        margin: 3rem 0;
+        padding: 2rem 0;
+    }
+    
+    .hero-section {
+        padding: 2rem 0;
+        margin-bottom: 3rem;
+    }
+}
+
+.service-feature-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.service-feature-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.service-feature-list li:last-child {
+    border-bottom: none;
+}
+
+.service-feature-list li::before {
+    content: "✓";
+    color: #28a745;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.process-step {
+    margin-bottom: 15px;
+    padding-left: 50px;
+    position: relative;
+}
+
+.process-step::before {
+    content: attr(data-step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #007bff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Page container for footer positioning */
+#page-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+
+#footer {
+  position: relative;
+  width: 100%;
+  margin-top: 150px;
+  clear: both;
+}
+
+/* Remove these conflicting styles if they exist */
+body {
+  display: block;
+  position: static;
+}
+
+main {
+  margin-bottom: 150px;
+}
+
+/* Ensure the main container has bottom spacing */
+.container {
+  margin-bottom: 50px;
+}

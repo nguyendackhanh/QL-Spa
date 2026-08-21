@@ -1,0 +1,381 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\QL_Spa.bundle.scp.css",
+      "PackagePath": "staticwebassets\\QL_Spa.lpk99cjea9.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\css\\admin.css",
+      "PackagePath": "staticwebassets\\css\\admin.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\about\\person_1.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\person_1.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\about\\person_2.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\person_2.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\about\\person_3.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\person_3.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\booking\\booking_1.jpg",
+      "PackagePath": "staticwebassets\\images\\booking\\booking_1.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\services\\LoanSpa_Exterior.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\LoanSpa_Exterior.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\services\\aromatherapy.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\aromatherapy.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\services\\body_treatment.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\body_treatment.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\services\\facial.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\facial.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\services\\hair_spa.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\hair_spa.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\services\\manicure.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\manicure.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\images\\services\\massage.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\massage.jpg"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\admin-booking-management.js",
+      "PackagePath": "staticwebassets\\js\\admin-booking-management.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\admin-booking.js",
+      "PackagePath": "staticwebassets\\js\\admin-booking.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\admin-chair.js",
+      "PackagePath": "staticwebassets\\js\\admin-chair.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\admin-room.js",
+      "PackagePath": "staticwebassets\\js\\admin-room.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\admin.js",
+      "PackagePath": "staticwebassets\\js\\admin.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\booking.js",
+      "PackagePath": "staticwebassets\\js\\booking.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\contact.js",
+      "PackagePath": "staticwebassets\\js\\contact.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\home.js",
+      "PackagePath": "staticwebassets\\js\\home.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\invoice-management.js",
+      "PackagePath": "staticwebassets\\js\\invoice-management.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\management.js",
+      "PackagePath": "staticwebassets\\js\\management.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\profile.js",
+      "PackagePath": "staticwebassets\\js\\profile.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\room.js",
+      "PackagePath": "staticwebassets\\js\\room.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\services.js",
+      "PackagePath": "staticwebassets\\js\\services.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "D:\\DACS_HTTT\\2_Demo_QL_Spa_CNPM_Nhom1\\QL_Spa\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.QL_Spa.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.QL_Spa.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.QL_Spa.props",
+      "PackagePath": "build\\QL_Spa.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.QL_Spa.props",
+      "PackagePath": "buildMultiTargeting\\QL_Spa.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.QL_Spa.props",
+      "PackagePath": "buildTransitive\\QL_Spa.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

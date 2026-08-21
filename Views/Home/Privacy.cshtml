@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Chính sách bảo mật";
+}
+
+<div class="container py-5 animate__animated animate__fadeIn">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-5">
+                    <h1 class="display-5 fw-bold text-primary mb-4">@ViewData["Title"]</h1>
+                    <div class="privacy-content">
+                        <div class="mb-5">
+                            <h4 class="mb-3">1. Thông tin chúng tôi thu thập</h4>
+                            <p>Chúng tôi thu thập các thông tin cá nhân như họ tên, địa chỉ email, số điện thoại và thông tin liên hệ khác khi bạn đăng ký hoặc sử dụng dịch vụ của chúng tôi.</p>
+                        </div>
+                        
+                        <div class="mb-5">
+                            <h4 class="mb-3">2. Cách chúng tôi sử dụng thông tin</h4>
+                            <p>Thông tin của bạn được sử dụng để cung cấp và cải thiện dịch vụ, liên hệ với bạn về các dịch vụ, và gửi thông tin cập nhật hoặc thông báo quan trọng.</p>
+                        </div>
+                        
+                        <div class="mb-5">
+                            <h4 class="mb-3">3. Bảo mật thông tin</h4>
+                            <p>Chúng tôi cam kết bảo vệ thông tin cá nhân của bạn bằng các biện pháp bảo mật phù hợp và không chia sẻ thông tin với bên thứ ba khi chưa được sự đồng ý của bạn.</p>
+                        </div>
+                        
+                        <div class="mb-5">
+                            <h4 class="mb-3">4. Cookie và công nghệ theo dõi</h4>
+                            <p>Chúng tôi sử dụng cookie và các công nghệ tương tự để theo dõi hoạt động trên trang web của chúng tôi và thu thập thông tin nhất định.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        .privacy-content h4 {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .privacy-content p {
+            color: #6c757d;
+            line-height: 1.8;
+        }
+        
+        .card {
+            border-radius: 15px;
+            overflow: hidden;
+        }
+    </style>
+}
